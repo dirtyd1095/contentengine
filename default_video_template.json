@@ -1,0 +1,46 @@
+{
+  "video": {
+    "scale": 0.7,
+    "position": {
+      "x": "center",
+      "y": "center"
+    },
+    "background": {
+      "color": "#000000"
+    }
+  },
+  "text_overlays": [
+    {
+      "content": "{{headline}}",
+      "font": "Helvetica-Bold",
+      "size": 36,
+      "color": "#FFFFFF",
+      "position": {
+        "x": "center",
+        "y": "top",
+        "offsetY": 50
+      },
+      "shadow": {
+        "color": "#000000",
+        "x": 2,
+        "y": 2
+      }
+    },
+    {
+      "content": "{{subheadline}}",
+      "font": "Helvetica",
+      "size": 24,
+      "color": "#DDDDDD",
+      "position": {
+        "x": "center",
+        "y": "bottom",
+        "offsetY": -50
+      },
+      "shadow": {
+        "color": "#000000",
+        "x": 1,
+        "y": 1
+      }
+    }
+  ]
+}

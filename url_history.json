@@ -1,0 +1,16 @@
+{
+  "youtube": [
+    "https://www.youtube.com/@YouTube/shorts",
+    "https://www.youtube.com/watch?v=abc123",
+    "https://www.youtube.com/@test1"
+  ],
+  "twitch": [
+    "https://www.twitch.tv/teststreamer",
+    "https://clips.twitch.tv/clip123",
+    "https://www.twitch.tv/streamer1"
+  ],
+  "tiktok": [
+    "https://www.tiktok.com/@user2",
+    "https://www.tiktok.com/@user1"
+  ]
+}
